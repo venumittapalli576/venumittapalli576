@@ -8,11 +8,19 @@ Senior Software Engineer & Technical Lead. I build production LLM and agentic AI
 
 ## Open source
 
+Three tools for the same problem: AI coding agents write code that is out of date, claim work they did not do, and forget context between sessions. Each one checks itself in CI, so the claims below can be verified in the repo.
+
 **[modern-java-guidance](https://github.com/venumittapalli576/modern-java-guidance)** — Get your coding agent off 2014 Java. 117 version-aware guides, a zero-dependency scanner and a Claude Code hook for Java 25, Spring Boot 4, Spring AI 2 and LangChain4j. Also catches LLM model ids that providers have already shut down.
+- A self-test proves every guide against its own examples (152 detectors, 270 examples), and CI runs the scanner on JDK 17, 21 and 25 and builds the "after" examples on Spring Boot 4.
+- Tried on spring-petclinic, jhipster-sample-app and apache/kafka before release; the false positives found on Kafka were fixed, and the README says so.
 
-**[veridict](https://github.com/venumittapalli576/veridict)** — AI agent verification tool. Independently re-runs tests, checks the filesystem, and asks git whether what your AI coding agent *claims* it did is actually true. CLI + GitHub Action.
+**[veridict](https://github.com/venumittapalli576/veridict)** — AI agent verification tool. Independently re-runs tests, checks the filesystem, and asks git whether what your AI coding agent *claims* it did is actually true.
+- CLI plus a GitHub Action, with a test suite and CI. The demo in the README is real output that a script in the repo regenerates.
 
-**[anamne](https://github.com/venumittapalli576/anamne)** — Brain-inspired local-first memory layer for Claude, Cursor, and any MCP-compatible AI tool. Three memory tiers (episodic / scratchpad / working), ACT-R activation decay, 21 MCP tools, local SQLite + ChromaDB.
+**[anamne](https://github.com/venumittapalli576/anamne)** — Brain-inspired local-first memory layer for Claude, Cursor, and any MCP-compatible AI tool. Three memory tiers (episodic / scratchpad / working), ACT-R activation decay, 22 MCP tools, local SQLite + ChromaDB.
+- Published on PyPI, with tests that include an MCP integration test of the same handshake Claude uses.
+
+**How these are built:** with AI coding agents, under my direction. That is the point of all three: an agent's output is only as good as the checks around it, so each project carries its own tests, CI and sources for its claims.
 
 ---
 
