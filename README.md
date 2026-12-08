@@ -1,12 +1,14 @@
 # Venu Mittapalli
 
-Senior Software Engineer & Technical Lead at Volkswagen Group of America — Connected Services & AI org.
+Senior Software Engineer & Technical Lead. I build production LLM and agentic AI applications on the JVM and in the cloud, and I lead the team that ships them.
 
-7 years building production systems at scale: LLM/agentic AI applications, connected-vehicle platforms, real-time data streaming, and OAuth2/OIDC security infrastructure across 50+ microservices.
+7 years building production systems: LLM/agentic AI applications, real-time data streaming, and OAuth2/OIDC security across large microservice estates.
 
 ---
 
 ## Open source
+
+**[modern-java-guidance](https://github.com/venumittapalli576/modern-java-guidance)** — Get your coding agent off 2014 Java. 117 version-aware guides, a zero-dependency scanner and a Claude Code hook for Java 25, Spring Boot 4, Spring AI 2 and LangChain4j. Also catches LLM model ids that providers have already shut down.
 
 **[veridict](https://github.com/venumittapalli576/veridict)** — AI agent verification tool. Independently re-runs tests, checks the filesystem, and asks git whether what your AI coding agent *claims* it did is actually true. CLI + GitHub Action.
 
@@ -18,25 +20,24 @@ Senior Software Engineer & Technical Lead at Volkswagen Group of America — Con
 
 | Area | Technologies |
 |---|---|
-| AI / LLM | LangGraph · LangChain · Spring AI · RAG · pgvector · AWS Bedrock (Claude) · GCP Vertex AI (Gemini) · Vertex AI Search · Ollama |
-| Backend | Java · Spring Boot · Node.js (Fastify) · Apache Kafka · REST APIs · Microservices · event-driven streaming |
-| Cloud | GCP · AWS · Docker · Kubernetes (GKE) · GitHub Actions · Cloud Build |
+| AI / LLM | LangGraph · LangChain · Spring AI · LangChain4j · RAG · pgvector · AWS Bedrock · GCP Vertex AI · Ollama · MCP |
+| Backend | Java · Spring Boot · Node.js · Apache Kafka · REST APIs · Microservices · event-driven streaming |
+| Cloud | GCP · AWS · Docker · Kubernetes · GitHub Actions |
 | Data | PostgreSQL · BigQuery · Apache Spark · Apache Iceberg · dbt · DynamoDB · Redis |
-| Security | OAuth 2.0 · OpenID Connect · JWT · RBAC · API gateway (Kong) |
+| Security | OAuth 2.0 · OpenID Connect · JWT · RBAC · API gateways |
 
 ---
 
-## At work (not on GitHub)
+## What I build at work
 
-Most of my production work lives in private enterprise repos, but here's what it covers:
+Most of my production work is in private repositories. In general terms it covers:
 
-- **RAG pipeline** on Vertex AI Search with a semantic re-ranker agent and guardrail layers (Java, Spring AI, ~43K lines)
-- **Agentic ticket routing** — plugin-based LLM system (Orchestrator + Plugin Registry, vendor-neutral LLM factory: Ollama / Claude / Gemini)
-- **LangGraph pipeline** on AWS Bedrock (Claude) with hallucination checking and hybrid pgvector + BM25 RAG
-- **EV charging platform** (eMSP) built from scratch — OCPI 2.1.1, Tesla connectors, multi-tenant, token auth
-- **15 Kafka listener services** routing high-volume vehicle telematics between Apache Kafka and Google Cloud Pub/Sub
-- **OAuth 2.0 / OIDC authorization server** with JWT issuance/validation/introspection and user consent
+- **RAG systems** with re-ranking, guardrails and hybrid vector + keyword search
+- **Agentic workflows** with pluggable tools and vendor-neutral model access
+- **Evaluation and hallucination checks** for LLM output in production
+- **High-volume event streaming** between Kafka and cloud messaging services
+- **OAuth 2.0 / OIDC** authorization servers and API security
 
 ---
 
-[LinkedIn](https://linkedin.com/in/venu-m-088245136) · venumittapalli7@gmail.com · Northville, MI
+[LinkedIn](https://www.linkedin.com/in/venu-mittapalli-088245136) · Farmington Hills, MI
